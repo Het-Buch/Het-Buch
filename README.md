@@ -18,8 +18,7 @@
 
 ## 🔬 Currently Working On
 
-- 📹 Deep Learning–Based Event Timeline Reconstruction System  
-- 📊 Spatio-Temporal Risk Modeling & Forecasting  
+- 🌱 Agentic GeoAI for Crop Classification and Yield Prediction  
 
 ---
 
