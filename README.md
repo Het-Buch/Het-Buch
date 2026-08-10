@@ -16,10 +16,10 @@
 
 - 🎓 M.Tech Data Science student at **Pandit Deendayal Energy University**
 - 🛰️ Data Scientist Intern at **BISAG-N**, working on Agentic GeoAI for crop classification & yield prediction using Sentinel-2 remote sensing
-- 🧩 Focused on **Deep Learning, Computer Vision, and end-to-end ML systems** — not just notebooks, but production-style deployments
+- 🧩 Focused on **Deep Learning, Computer Vision, and end-to-end ML systems** - not just notebooks, but production-style deployments
 - 🤖 Currently deepening skills in **Agentic AI, RAG pipelines, and LLMOps**
 - 📝 Published research: **IEEE** (object detection) · **Elsevier** (veterinary cardiac AI review) · **Springer** (accepted, crack severity grading)
-- 🏅 GATE 2025 (Data Science & AI) — AIR 7448
+- 🏅 GATE 2025 (Data Science & AI) - AIR 7448
 - ⚙️ Building robust MLOps practices: data validation, latency budgets, containerized deployment, CVE-aware dependency hygiene
 
 ---
