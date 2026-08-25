@@ -105,9 +105,12 @@ Nature-inspired metaheuristics (PSO/GWO/BAT) for portfolio allocation, plus Lang
 
 ## 📝 Publications
 
-- **Barcode and QR Code Object Detection: An Experimental Study on YOLOv8 Models** — *IEEE INNOCOMP 2024*
-- **Deep Learning for Canine Cardiac Radiography** — *The Veterinary Journal, Elsevier (Q1)*
+- **Barcode and QR Code Object Detection: An Experimental Study on YOLOv8 Models** — *IEEE INNOCOMP, 2024*
+- **Deep Learning for Canine Cardiac Radiography** — *The Veterinary Journal, Elsevier (Q1), 2026*
 - **Scale-Invariant Severity Grading of Structural Cracks via Multi-Domain Deep Learning** — *Springer (Accepted, Dec 2026)*
+- **Graph-ZINB: A Spatio-Temporal Framework for Modeling Sparse Accidental Death Counts Across Indian States** — *Springer (In Review, Dec 2026)*
+- **Vehicles, Barcodes, and QR Codes Detection: A Performance Comparison of YOLO Versions and Deployment Using Streamlit** — *PeerJ Computer Science (In Review, 2026)*
+
 
 ---
 
