@@ -20,7 +20,7 @@
 - 🤖 Currently deepening skills in **Agentic AI, RAG pipelines, and LLMOps**
 - 📝 Published research: **IEEE** (object detection) · **Elsevier** (veterinary cardiac AI review) · **Springer** (accepted, crack severity grading)
 - 🏅 GATE 2025 (Data Science & AI) - AIR 7448
-- ⚙️ Building robust MLOps practices: data validation, latency budgets, containerized deployment, CVE-aware dependency hygiene
+- ⚙️ Building robust MLOps practices: data validation, containerized deployment
 
 ---
 
@@ -62,10 +62,9 @@
 ### ⚙️ Backend & Systems
 <p>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+ <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
 ### ☁️ Cloud & DevOps
@@ -73,7 +72,6 @@
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </p>
 
@@ -105,11 +103,11 @@ Nature-inspired metaheuristics (PSO/GWO/BAT) for portfolio allocation, plus Lang
 
 ## 📝 Publications
 
-- **Barcode and QR Code Object Detection: An Experimental Study on YOLOv8 Models** — *IEEE INNOCOMP, 2024*
-- **Deep Learning for Canine Cardiac Radiography** — *The Veterinary Journal, Elsevier (Q1), 2026*
+- **Barcode and QR Code Object Detection: An Experimental Study on YOLOv8 Models** — *IEEE INNOCOMP, 2024* · [DOI](https://doi.org/10.1109/INNOCOMP63224.2024.00127)
+- **Deep Learning for Canine Cardiac Radiography** — *The Veterinary Journal, Elsevier (Q1), 2026* · [DOI](https://doi.org/10.1016/j.tvjl.2026.106797)
 - **Scale-Invariant Severity Grading of Structural Cracks via Multi-Domain Deep Learning** — *Springer (Accepted, Dec 2026)*
-- **Graph-ZINB: A Spatio-Temporal Framework for Modeling Sparse Accidental Death Counts Across Indian States** — *Springer (In Review, Dec 2026)*
-- **Vehicles, Barcodes, and QR Codes Detection: A Performance Comparison of YOLO Versions and Deployment Using Streamlit** — *PeerJ Computer Science (In Review, 2026)*
+- **Graph-ZINB: A Spatio-Temporal Framework for Modeling Sparse Accidental Death Counts Across Indian States** — *Springer (In Review)*
+- **Vehicles, Barcodes, and QR Codes Detection: A Performance Comparison of YOLO Versions and Deployment Using Streamlit** — *PeerJ Computer Science (In Review)*
 
 
 ---
